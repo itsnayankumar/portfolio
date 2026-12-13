@@ -1,0 +1,38 @@
+*{ 
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; 
+}
+
+:root{
+    --bg-color:#121212;
+    --font-main: 'Space Grotesk', sans-serif;
+}
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-color);
+  color: white;
+  font-size: 16px;
+  line-height: 1.6;
+}
+a{
+  text-decoration: none;
+  color: white;
+}
+html{
+  scrollbar-color: white #282829;
+  scrollbar-width: thin;
+}
+section{
+  border: 2px solid #282829;
+  background-color: #282829;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  border-radius: 16px;
+  padding: 24px;
+}
+hr {
+    border: none;
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.12);
+    margin: 20px 0;
+}
